@@ -22,24 +22,44 @@
             </nav>
 
         <section>
-          <h2>Personal Projects in Progress</h2>
-          <article class="project">
-            <hr/>
-            <p>I do keep my most of my repositories private on Github.</p>
-            <hr/>
-            <p class="name"><a href="https://camandcami.com"  target="_blank">Cam and Cami</a></p>
-     <!--        <p class="name"><a href="other/pwgen.html" target="_blank"> Password Generator</a></p> -->
-             <hr/>
-            <p class="name"><a href="other/books.html" target="_blank"> My Tech Book Tracker</a></p>
-             <hr/>
-             <p class="name">My Utility Usage</p>
-    
-          </article>
+          <h2>Password Generator</h2>
+          <fieldset class="radio-group">
+            <legend>Password length</legend>
+            <label>
+              <input type="radio" name="password-length" value="8" checked />
+              8 characters
+            </label>
+            <label>
+              <input type="radio" name="password-length" value="12" />
+              12 characters
+            </label>
+            <label>
+              <input type="radio" name="password-length" value="16" />
+              16 characters
+            </label>
+          </fieldset>
+
+          <fieldset class="radio-group">
+            <legend>Special characters</legend>
+            <label>
+              <input type="radio" name="password-special-characters" value="none" />
+              No special characters
+            </label>
+            <label>
+              <input type="radio" name="password-special-characters" value="common" checked />
+              Most common special characters
+            </label>
+            <label>
+              <input type="radio" name="password-special-characters" value="any" />
+              Any special characters
+            </label>
+          </fieldset>
+
         </section>
       </main>      
       <hr class="bottom-line">
       <footer>
-        <P>Copyright &copy 2024, Camilla Sisemore</P>
+        <P>Copyright &copy 2026, Camilla Sisemore</P>
   </footer>
     </div>
   </body>

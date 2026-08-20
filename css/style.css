@@ -97,6 +97,33 @@ body {
     font-size: small;
     color: #4ADF86;
 }
+
+  .radio-group {
+    border: 1px solid #2F327C;
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin: 20px auto;
+    max-width: 520px;
+    padding: 16px;
+  }
+
+  .radio-group legend {
+    color: #2F327C;
+    font-weight: bold;
+    padding: 0 8px;
+  }
+
+  .radio-group label {
+    align-items: center;
+    display: flex;
+    gap: 6px;
+  }
+
+  .radio-group input {
+    accent-color: #bd03fb;
+  }
+
 .text-area {
   display: flex;
   align-items: center;
