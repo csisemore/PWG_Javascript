@@ -34,7 +34,7 @@
               12 characters
             </label>
             <label>
-              <input type="radio" name="password-length" value="16" />
+              <input type="radio" id="twenty-long" name="password-length" value="16" />
               16 characters
             </label>
           </fieldset>
@@ -50,10 +50,13 @@
               Most common special characters
             </label>
             <label>
-              <input type="radio" name="password-special-characters" value="any" />
+              <input type="radio" id="symbols" name="password-special-characters" value="any" />
               Any special characters
             </label>
           </fieldset>
+
+          <button id="pass-generator" type="button">Generate password</button>
+          <p id="output-one" aria-live="polite">Your password will appear here.</p>
 
         </section>
       </main>      
@@ -62,5 +65,6 @@
         <P>Copyright &copy 2026, Camilla Sisemore</P>
   </footer>
     </div>
+    <script src="generate.js"></script>
   </body>
 </html>
