@@ -1,0 +1,23 @@
+{
+  "name": "pwg_javascript",
+  "version": "1.0.0",
+  "description": "This is a password generator written in JavaScript.",
+  "main": "generate.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/csisemore/PWG_Javascript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/csisemore/PWG_Javascript/issues"
+  },
+  "homepage": "https://github.com/csisemore/PWG_Javascript#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}

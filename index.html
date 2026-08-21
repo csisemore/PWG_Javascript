@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
     <link href="css/style.css" rel="stylesheet"/>
   </head>
@@ -14,7 +15,7 @@
                     <ul>
                         <li><a href="#">home</a></li>
                   <!--  <li><a href="https://github.com/csisemore" target="_blank">github</a></li>-->
-                        <li><a href="https://www.linkedin.com/in/camilla-sisemore" target="_blank">LinkedIn</a></li>
+                        <li><a href="https://www.linkedin.com/in/camilla-sisemore" target="_blank" rel="noopener">LinkedIn</a></li>
                         <li><a href="mailto:camilla@csisemore.com">Contact</a></li>
 
                     </ul>
@@ -54,8 +55,9 @@
               Any special characters
             </label>
           </fieldset>
-
-          <button id="pass-generator" type="button">Generate password</button>
+          <div class="flex-container">
+           <button id="pass-generator" type="button">Generate password</button>
+           </div>
           <p id="output-one" aria-live="polite">Your password will appear here.</p>
 
         </section>
